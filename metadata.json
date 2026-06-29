@@ -1,0 +1,6 @@
+{
+  "name": "Reforço Pro",
+  "description": "Gerencie seu reforço escolar de forma simples e profissional. Controle alunos, mensalidades, responsáveis, turmas e comunicação em um único sistema intuitivo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
